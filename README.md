@@ -31,6 +31,7 @@
 | COCO API | API调用/按量计费 | 已启用 122 个：Claude 全系、GPT·Codex、Gemini、DeepSeek/Qwen/GLM、Grok、Kimi，另有图像/视频/语音 | 1:1 按量计费（`quota_per_unit=500000`，即 $1 = 500000 额度）；另有 0 倍率「公益组」 | cocoapi.top | ⬜ 待补 | NewAPI 架构，兼容 OpenAI 与 Claude Messages 协议；每日签到可领额度（以 `/api/status` 实时为准，核验 2026-10-27） |
 | MomAPI（老妈 API） | API调用（OpenAI 兼容） | GPT 与 GPT Image 相关型号 | momapi.link/pricing | momapi.link | ⬜ 待补 | 第三方服务，非 OpenAI 官方；联系 support@momapi.link |
 | LinkAGI | API调用，人民币按量计费 | GPT / Claude / Gemini / Grok / DeepSeek / GLM | api.linktoagi.com/pricing；GPT 分组系数 Sale 0.15 / Plus 0.18 / Pro 0.25（站内计费系数，非官价折扣） | api.linktoagi.com | ⬜ 待补 | 可按项目建独立 API Key，控制台核对每次调用的 Token 与实扣 |
+| 吨吨DunDunToken 🔥 | API调用/按量计费 | 主流文本、图像与视频模型，另有破甲与无审查分组 🔓 | dunduntoken.com/zh-cn/pricing 公开全部单价；同模型多档倍率（GPT 特惠 0.1x 起），单笔充值满 10 享 9 折 🎁 | dunduntoken.com | ⬜ 待补 | 老牌稳定、重度编程用户的批发价 token 仓，服务个人、开发者、团队与企业；多源智能路由、故障自动切换 ⚡，企业可分配成员额度、按项目管理密钥并对公结算；支付宝/微信/USDT 等全支持，真人客服在线 💬 |
 
 ## 📝 登记你的项目
 
