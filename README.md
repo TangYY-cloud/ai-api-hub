@@ -31,6 +31,7 @@
 | COCO API | API调用/按量计费 | 已启用 122 个：Claude 全系、GPT·Codex、Gemini、DeepSeek/Qwen/GLM、Grok、Kimi，另有图像/视频/语音 | 1:1 按量计费（`quota_per_unit=500000`，即 $1 = 500000 额度）；另有 0 倍率「公益组」 | cocoapi.top | ⬜ 待补 | NewAPI 架构，兼容 OpenAI 与 Claude Messages 协议；每日签到可领额度（以 `/api/status` 实时为准，核验 2026-10-27） |
 | MomAPI（老妈 API） | API调用（OpenAI 兼容） | GPT 与 GPT Image 相关型号 | momapi.link/pricing | momapi.link | ⬜ 待补 | 第三方服务，非 OpenAI 官方；联系 support@momapi.link |
 | LinkAGI | API调用，人民币按量计费 | GPT / Claude / Gemini / Grok / DeepSeek / GLM | api.linktoagi.com/pricing；GPT 分组系数 Sale 0.15 / Plus 0.18 / Pro 0.25（站内计费系数，非官价折扣） | api.linktoagi.com | ⬜ 待补 | 可按项目建独立 API Key，控制台核对每次调用的 Token 与实扣 |
+| MiniMax 直供推理中转 | API调用/按量计费（OpenAI + Anthropic 双协议） | 6 个 MiniMax 文本推理模型：M2.7 / M2.5 / M2.7-highspeed / M2.5-highspeed / M3 / M3.1-Flash | 官方 list 的 0.30x–0.45x（官方价 2026-12-17 核对）；machine-readable: relay.xawd.my.id/pricing.json | relay.xawd.my.id | ✅ 6/6 = 100%（2026-12-17 自测，MiniMax-M3，延迟 1.88–2.80s） | 自营 300+ MiniMax Code 账号池直连官方通道；按 token 预付、无月费；每买家独立 key + 独立账号切片，可作 new-api / one-api 上游渠道；运营方自述（供给方自行登记） |
 
 ## 📝 登记你的项目
 
