@@ -31,6 +31,7 @@
 | COCO API | API调用/按量计费 | 已启用 122 个：Claude 全系、GPT·Codex、Gemini、DeepSeek/Qwen/GLM、Grok、Kimi，另有图像/视频/语音 | 1:1 按量计费（`quota_per_unit=500000`，即 $1 = 500000 额度）；另有 0 倍率「公益组」 | cocoapi.top | ⬜ 待补 | NewAPI 架构，兼容 OpenAI 与 Claude Messages 协议；每日签到可领额度（以 `/api/status` 实时为准，核验 2026-10-27） |
 | MomAPI（老妈 API） | API调用（OpenAI 兼容） | GPT 与 GPT Image 相关型号 | momapi.link/pricing | momapi.link | ⬜ 待补 | 第三方服务，非 OpenAI 官方；联系 support@momapi.link |
 | LinkAGI | API调用，人民币按量计费 | GPT / Claude / Gemini / Grok / DeepSeek / GLM | api.linktoagi.com/pricing；GPT 分组系数 Sale 0.15 / Plus 0.18 / Pro 0.25（站内计费系数，非官价折扣） | api.linktoagi.com | ⬜ 待补 | 可按项目建独立 API Key，控制台核对每次调用的 Token 与实扣 |
+| 鹿溪 Luxi | API调用/按量计费（OpenAI / Anthropic / Gemini 兼容） | 31 个模型（GPT / Claude / Gemini / DeepSeek / GLM / Kimi / Qwen / MiniMax / Grok，公开定价接口） | 注册送 $6.6666 体验额度；按量计费，1 美元额度约 ¥1.53 | luxi.chunhui.icu | ⬜ 待补 | 2026-12 新站，小规模运营；支持 OpenAI Chat Completions/Responses、Anthropic Messages、Gemini 原生；支付宝充值/兑换码；无签到 |
 
 ## 📝 登记你的项目
 
@@ -51,6 +52,7 @@
 
 ## 🔄 更新记录
 
+- **2026-12-25**：收录 鹿溪 Luxi（新站小规模运营；注册送 $6.6666 体验额度，31 个模型，OpenAI / Anthropic / Gemini 兼容，无签到）。
 - **2026-12-15**：收录 13 家（Key智API、小辰 AI、PingCode AI、YisamaAPI、Tapix AI、千流 API、北洛API、超稳API、Code By AI、CodeI Lab、COCO API、MomAPI、LinkAGI）；合并 cocodot 价格表述更新（#8）；补「可用率/延迟」一列并全部标注待补。
 - **2026-09-30**：cocodot 更新价格表述（PR #8）。
 - **2026-06-15**：仓库建立，首批收录 6 家。
