@@ -31,6 +31,7 @@
 | COCO API | API调用/按量计费 | 已启用 122 个：Claude 全系、GPT·Codex、Gemini、DeepSeek/Qwen/GLM、Grok、Kimi，另有图像/视频/语音 | 1:1 按量计费（`quota_per_unit=500000`，即 $1 = 500000 额度）；另有 0 倍率「公益组」 | cocoapi.top | ⬜ 待补 | NewAPI 架构，兼容 OpenAI 与 Claude Messages 协议；每日签到可领额度（以 `/api/status` 实时为准，核验 2026-10-27） |
 | MomAPI（老妈 API） | API调用（OpenAI 兼容） | GPT 与 GPT Image 相关型号 | momapi.link/pricing | momapi.link | ⬜ 待补 | 第三方服务，非 OpenAI 官方；联系 support@momapi.link |
 | LinkAGI | API调用，人民币按量计费 | GPT / Claude / Gemini / Grok / DeepSeek / GLM | api.linktoagi.com/pricing；GPT 分组系数 Sale 0.15 / Plus 0.18 / Pro 0.25（站内计费系数，非官价折扣） | api.linktoagi.com | ⬜ 待补 | 可按项目建独立 API Key，控制台核对每次调用的 Token 与实扣 |
+| LwyLink | API调用/按量计费（OpenAI 兼容） | OpenAI GPT-6.3/6.2/6.1 及绘图、Google Gemini 4、DeepSeek V4/V4.1、Kimi K3.1/K3.2（15 个在线模型 / 19 条路由） | lwylink.xyz/pricing（实时汇率与官价双币对比：GPT 0.10x/0.15x、Gemini 0.60x、DeepSeek 0.20x、Kimi 0.23x，运营方自述） | lwylink.xyz | ⬜ 待补 | Base URL `https://lwylink.xyz/v1`（备用 `api.lwylink.xyz/v1`）；支持 OpenAI Chat / Responses、流式与缓存；预付按量，支付宝 1 元起充 |
 
 ## 📝 登记你的项目
 
